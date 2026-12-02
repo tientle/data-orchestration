@@ -1,0 +1,19 @@
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment variables and credentials
+.env
+.streamlit/secrets.toml
+
+# macOS
+.DS_Store
+
+# Local workflow status
+outputs/agent_status.json
+.venv-deploy/
