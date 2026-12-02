@@ -1,0 +1,8 @@
+{
+  "baseline_accuracy": 0.9011990407673861,
+  "actual_reorder_rate": 0.09880095923261391,
+  "true_negatives": 12350,
+  "false_positives": 4561,
+  "false_negatives": 544,
+  "true_positives": 1310
+}

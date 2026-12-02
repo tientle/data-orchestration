@@ -1,0 +1,135 @@
+aisle_id,department_id,aisle,department
+27,5,beers coolers,alcohol
+28,5,red wines,alcohol
+134,5,specialty wines champagnes,alcohol
+124,5,spirits,alcohol
+62,5,white wines,alcohol
+82,18,baby accessories,babies
+102,18,baby bath body care,babies
+92,18,baby food formula,babies
+56,18,diapers wipes,babies
+8,3,bakery desserts,bakery
+112,3,bread,bakery
+93,3,breakfast bakery,bakery
+43,3,buns rolls,bakery
+128,3,tortillas flat bread,bakery
+90,7,cocoa drink mixes,beverages
+26,7,coffee,beverages
+64,7,energy sports drinks,beverages
+98,7,juice nectars,beverages
+31,7,refrigerated,beverages
+77,7,soft drinks,beverages
+94,7,tea,beverages
+115,7,water seltzer sparkling water,beverages
+48,14,breakfast bars pastries,breakfast
+121,14,cereal,breakfast
+57,14,granola,breakfast
+130,14,hot cereal pancake mixes,breakfast
+18,10,bulk dried fruits vegetables,bulk
+68,10,bulk grains rice dried goods,bulk
+99,15,canned fruit applesauce,canned goods
+81,15,canned jarred vegetables,canned goods
+59,15,canned meals beans,canned goods
+95,15,canned meat seafood,canned goods
+69,15,soup broth bouillon,canned goods
+36,16,butter,dairy eggs
+53,16,cream,dairy eggs
+86,16,eggs,dairy eggs
+84,16,milk,dairy eggs
+108,16,other creams cheeses,dairy eggs
+21,16,packaged cheese,dairy eggs
+71,16,refrigerated pudding desserts,dairy eggs
+91,16,soy lactosefree,dairy eggs
+2,16,specialty cheeses,dairy eggs
+120,16,yogurt,dairy eggs
+67,20,fresh dips tapenades,deli
+96,20,lunch meat,deli
+13,20,prepared meals,deli
+1,20,prepared soups salads,deli
+14,20,tofu meat alternatives,deli
+131,9,dry pasta,dry goods pasta
+12,9,fresh pasta,dry goods pasta
+63,9,grains rice dried goods,dry goods pasta
+4,9,instant foods,dry goods pasta
+9,9,pasta sauce,dry goods pasta
+129,1,frozen appetizers sides,frozen
+58,1,frozen breads doughs,frozen
+52,1,frozen breakfast,frozen
+119,1,frozen dessert,frozen
+113,1,frozen juice,frozen
+38,1,frozen meals,frozen
+34,1,frozen meat seafood,frozen
+79,1,frozen pizza,frozen
+116,1,frozen produce,frozen
+42,1,frozen vegan vegetarian,frozen
+37,1,ice cream ice,frozen
+101,17,air fresheners candles,household
+114,17,cleaning products,household
+74,17,dish detergents,household
+85,17,food storage,household
+10,17,kitchen supplies,household
+75,17,laundry,household
+87,17,more household,household
+54,17,paper goods,household
+111,17,plates bowls cups flatware,household
+60,17,trash bags liners,household
+66,6,asian foods,international
+76,6,indian foods,international
+33,6,kosher foods,international
+30,6,latino foods,international
+106,12,hot dogs bacon sausage,meat seafood
+122,12,meat counter,meat seafood
+7,12,packaged meat,meat seafood
+49,12,packaged poultry,meat seafood
+15,12,packaged seafood,meat seafood
+35,12,poultry counter,meat seafood
+39,12,seafood counter,meat seafood
+100,21,missing,missing
+6,2,other,other
+17,13,baking ingredients,pantry
+97,13,baking supplies decor,pantry
+72,13,condiments,pantry
+105,13,doughs gelatins bake mixes,pantry
+29,13,honeys syrups nectars,pantry
+5,13,marinades meat preparation,pantry
+19,13,oils vinegars,pantry
+110,13,pickled goods olives,pantry
+51,13,preserved dips spreads,pantry
+89,13,salad dressing toppings,pantry
+104,13,spices seasonings,pantry
+88,13,spreads,pantry
+132,11,beauty,personal care
+127,11,body lotions soap,personal care
+11,11,cold flu allergy,personal care
+80,11,deodorants,personal care
+70,11,digestion,personal care
+44,11,eye ear care,personal care
+73,11,facial care,personal care
+126,11,feminine care,personal care
+118,11,first aid,personal care
+22,11,hair care,personal care
+133,11,muscles joints pain relief,personal care
+20,11,oral hygiene,personal care
+65,11,protein meal replacements,personal care
+55,11,shave needs,personal care
+109,11,skin care,personal care
+25,11,soap,personal care
+47,11,vitamins supplements,personal care
+41,8,cat food care,pets
+40,8,dog food care,pets
+24,4,fresh fruits,produce
+16,4,fresh herbs,produce
+83,4,fresh vegetables,produce
+32,4,packaged produce,produce
+123,4,packaged vegetables fruits,produce
+45,19,candy chocolate,snacks
+107,19,chips pretzels,snacks
+61,19,cookies cakes,snacks
+78,19,crackers,snacks
+3,19,energy granola bars,snacks
+50,19,fruit vegetable snacks,snacks
+103,19,ice cream toppings,snacks
+46,19,mint gum,snacks
+117,19,nuts seeds dried fruit,snacks
+23,19,popcorn jerky,snacks
+125,19,trail mix snack mix,snacks
